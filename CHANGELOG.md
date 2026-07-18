@@ -1,5 +1,11 @@
 # Changes
 
+## [0.5.0](https://github.com/prantlf/v-debug/compare/v0.4.1...v0.5.0) (2026-07-18)
+
+### Features
+
+* Adapt to breaking changes in V ([48facce](https://github.com/prantlf/v-debug/commit/48facceb6889075bc4f27baa280f33f6d8503691))
+
 ## [0.4.1](https://github.com/prantlf/v-debug/compare/v0.4.0...v0.4.1) (2025-07-31)
 
 ### Bug Fixes
