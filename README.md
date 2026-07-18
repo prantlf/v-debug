@@ -188,9 +188,9 @@ If the input path isn't based on the current working directory, but the parent p
     cwd:  /Users/prantlf/Sources/v-debug
     rwd:  .
 
-    path: /Users/prantlf/Sources/v-debug/lib
+    path: /Users/prantlf/Sources/v-debug/.git
     cwd:  /Users/prantlf/Sources/v-debug
-    rwd:  ./lib
+    rwd:  ./.git
 
     path: /Users/prantlf/Sources
     cwd:  /Users/prantlf/Sources/v-debug
