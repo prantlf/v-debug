@@ -1,5 +1,11 @@
 # Changes
 
+## [0.6.0](https://github.com/prantlf/v-debug/compare/v0.5.0...v0.6.0) (2026-07-18)
+
+### Features
+
+* Adapt to breaking changes in V II ([7fefc0a](https://github.com/prantlf/v-debug/commit/7fefc0a2714414bb4d0e1328590c4698fe716399))
+
 ## [0.5.0](https://github.com/prantlf/v-debug/compare/v0.4.1...v0.5.0) (2026-07-18)
 
 ### Features
