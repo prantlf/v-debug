@@ -4,7 +4,7 @@ import math { round }
 import strings { Builder }
 import time { Time }
 
-const millisecond = 1_000
+const millisecond = u64(1_000)
 
 const second = millisecond * 1_000
 
